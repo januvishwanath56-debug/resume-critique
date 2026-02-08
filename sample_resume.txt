@@ -1,0 +1,67 @@
+John Carter
+Email: john.carter.dev@example.com
+Phone: +1 555 123 4567
+Location: New York, USA
+LinkedIn: linkedin.com/in/johncarterdev
+GitHub: github.com/johncarterdev
+
+------------------------------------------------------------
+
+SUMMARY
+Motivated Computer Science graduate with strong problem-solving skills and hands-on experience in web development and machine learning projects. Seeking an entry-level software developer role to contribute to scalable applications.
+
+------------------------------------------------------------
+
+SKILLS
+Programming: Python, JavaScript, Java, C++
+Web: HTML, CSS, React, Node.js
+Databases: MySQL, MongoDB
+Tools: Git, Docker, VS Code
+Other: Data Structures, Algorithms, REST APIs
+
+------------------------------------------------------------
+
+EDUCATION
+Bachelor of Science in Computer Science  
+University of California — 2024  
+GPA: 3.7 / 4.0
+
+------------------------------------------------------------
+
+PROJECTS
+
+Task Manager Web App
+• Built a full-stack task management application using React and Node.js  
+• Implemented authentication and CRUD operations  
+• Deployed using Docker and AWS  
+
+Movie Recommendation System
+• Developed a recommendation engine using Python and collaborative filtering  
+• Improved prediction accuracy by 15% through model tuning  
+
+------------------------------------------------------------
+
+EXPERIENCE
+
+Software Development Intern — TechNova Solutions  
+Jun 2023 – Aug 2023
+• Assisted in developing internal dashboards using React  
+• Optimized database queries reducing load time by 20%  
+• Collaborated with a team of 5 developers using Agile methodology  
+
+------------------------------------------------------------
+
+CERTIFICATIONS
+• AWS Cloud Practitioner  
+• Google Data Analytics Certificate  
+
+------------------------------------------------------------
+
+ACHIEVEMENTS
+• Winner — University Hackathon 2023  
+• Top 5% — National Coding Challenge  
+
+------------------------------------------------------------
+
+INTERESTS
+Open-source contribution, UI/UX design, AI research
